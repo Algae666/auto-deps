@@ -16,7 +16,7 @@
         <kafka.avro.serializer.version>3.0.0</kafka.avro.serializer.version>
         <avro.version>1.11.5</avro.version>
         <jackson.core.version>2.18.11</jackson.core.version>
-        <google.guava.version>32.0.0-jre</google.guava.version>
+        <google.guava.version>33.7.2-jre</google.guava.version>
         <fluency.version>1.8.1</fluency.version>
         <spark.version>2.4.8</spark.version>
     </properties>
